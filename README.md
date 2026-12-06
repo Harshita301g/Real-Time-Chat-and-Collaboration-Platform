@@ -17,13 +17,22 @@ A Slack-style app: **React + Vite**, **Node/Express**, **Socket.IO**, **MongoDB*
 - Redis is **optional**. Without it, presence and cache run in memory (fine for one server).
 
 ## Run in VS Code
-1. Open the `chatapp` folder in VS Code and open the terminal (Ctrl + `).
-2. Copy the env file: `copy server\.env.example server\.env` (Windows CMD) or `cp server/.env.example server/.env`
-3. Install everything: `npm run install:all`
-4. Make sure MongoDB is running. Without a local install, start MongoDB and Redis with Docker: `npm run infra`
+1. Clone the repo and go into the project folder:
+   ```bash
+   git clone https://github.com/Harshita301g/Real-Time-Chat-and-Collaboration-Platform.git
+   cd Real-Time-Chat-and-Collaboration-Platform
+   ```
+2. Open the folder in VS Code and open the terminal (Ctrl + `).
+3. Create your env file by copying the example:
+   ```bash
+   cp server/.env.example server/.env
+   ```
+   On Windows Command Prompt use `copy server\.env.example server\.env`.
+4. Install everything: `npm run install:all`
+5. Make sure MongoDB is running. Without a local install, start MongoDB and Redis with Docker: `npm run infra`
    (then set `REDIS_URL=redis://127.0.0.1:6379` in `server/.env` to turn Redis on).
-5. Start the app: `npm run dev`
-6. Open http://localhost:5173. Register two accounts (use a private window for the second) and chat.
+6. Start the app: `npm run dev`
+7. Open http://localhost:5173. Register two accounts (use a private window for the second) and chat.
 
 ## Run everything in Docker
 ```bash
